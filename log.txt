@@ -1,0 +1,18 @@
+24/04/2026 19:05:41 https://corecode.com.br- online: true
+24/04/2026 19:05:41 https://corecode.com.br/teste- online: false
+24/04/2026 19:05:41 https://imsena.corecode.com.br- online: true
+24/04/2026 19:05:44 https://corecode.com.br- online: true
+24/04/2026 19:05:44 https://corecode.com.br/teste- online: false
+24/04/2026 19:05:45 https://imsena.corecode.com.br- online: true
+24/04/2026 19:05:48 https://corecode.com.br- online: true
+24/04/2026 19:05:48 https://corecode.com.br/teste- online: false
+24/04/2026 19:05:48 https://imsena.corecode.com.br- online: true
+24/04/2026 19:06:01 - https://corecode.com.br- online: true
+24/04/2026 19:06:01 - https://corecode.com.br/teste- online: false
+24/04/2026 19:06:01 - https://imsena.corecode.com.br- online: true
+24/04/2026 19:06:04 - https://corecode.com.br- online: true
+24/04/2026 19:06:04 - https://corecode.com.br/teste- online: false
+24/04/2026 19:06:04 - https://imsena.corecode.com.br- online: true
+24/04/2026 19:06:07 - https://corecode.com.br- online: true
+24/04/2026 19:06:07 - https://corecode.com.br/teste- online: false
+24/04/2026 19:06:07 - https://imsena.corecode.com.br- online: true
